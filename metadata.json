@@ -1,0 +1,5 @@
+{
+  "name": "AI English Grammar Master",
+  "description": "A futuristic, AI-powered English grammar learning app for beginners to advanced students with Hindi-English support and gamification.",
+  "requestFramePermissions": ["microphone"]
+}
